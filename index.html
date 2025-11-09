@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>tassiflow — Digital Craft</title>
+  <meta name="description" content="Digital business card of tassiflow — programming, design, and creative technology." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #1e1e1e;
+      color: #f1f1f1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 2rem;
+    }
+    .card {
+      background: #2a2a2a;
+      border-radius: 24px;
+      box-shadow: 8px 8px 16px #161616, -8px -8px 16px #363636;
+      padding: 3rem;
+      max-width: 420px;
+      transition: all 0.3s ease;
+    }
+    .card:hover {
+      box-shadow: 6px 6px 14px #141414, -6px -6px 14px #383838;
+    }
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin: 0 auto 1.5rem;
+      box-shadow: inset 4px 4px 8px #1a1a1a, inset -4px -4px 8px #343434;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #888;
+    }
+    .name {
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+    .tagline {
+      font-size: 0.9rem;
+      color: #aaa;
+      margin-bottom: 2rem;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .btn {
+      background: #2a2a2a;
+      box-shadow: 5px 5px 10px #181818, -5px -5px 10px #343434;
+      border-radius: 12px;
+      padding: 0.75rem 1.5rem;
+      color: #f1f1f1;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+    .btn:hover {
+      box-shadow: inset 5px 5px 10px #181818, inset -5px -5px 10px #343434;
+      transform: translateY(1px);
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">tf</div>
+    <h1 class="name">tassiflow</h1>
+    <p class="tagline">Coding | Design | Creative Tech</p>
+
+    <div class="links">
+      <a href="https://github.com/tassiflow" target="_blank" class="btn">GitHub</a>
+      <a href="https://tassiflow.dev/projects" target="_blank" class="btn">Projects</a>
+      <a href="mailto:hello@tassiflow.dev" class="btn">Contact</a>
+    </div>
+  </div>
+  <footer>© <span id="year"></span> tassiflow — crafted with care</footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
